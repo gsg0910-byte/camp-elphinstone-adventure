@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YMCA Camp Elphinstone Adventure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section id="homeScreen" class="screen active" aria-labelledby="homeTitle">
+      <div class="hero-panel">
+        <div class="camp-badge">Camp English Adventure</div>
+        <h1 id="homeTitle">YMCA Camp Elphinstone Adventure</h1>
+        <p class="subtitle">From Taiwan to Howe Sound</p>
+        <div class="route-art" aria-hidden="true"><span>&#127481;&#127484;</span><i></i><span>&#9992;&#65039;</span><i></i><span>&#9973;</span><i></i><span>&#127957;&#65039;</span></div>
+      </div>
+      <div class="home-grid">
+        <div class="panel"><h2>Choose Camper</h2><div class="child-buttons"><button class="child-button" data-child="Eddie" type="button"><span class="avatar">&#129517;</span><b>Eddie</b><small>Explorer Mode</small></button><button class="child-button" data-child="Wayne" type="button"><span class="avatar">&#11088;</span><b>Wayne</b><small>Junior Camper Mode</small></button></div></div>
+        <div class="panel"><h2>Adventure Progress</h2><p id="selectedChildLabel" class="selected-child"></p><div class="progress-bar"><span id="progressFill"></span></div><p id="progressText" class="progress-text"></p><button id="startButton" class="primary-button" type="button">Start Adventure</button></div>
+      </div>
+    </section>
+
+    <section id="mapScreen" class="screen" aria-labelledby="mapTitle">
+      <header class="screen-header"><button class="ghost-button" id="backHomeButton" type="button">Home</button><div><p class="eyebrow" id="mapCamperName"></p><h2 id="mapTitle">Camp Map</h2></div><button class="ghost-button" id="certificateButton" type="button">Certificate</button></header>
+      <div class="map-scene">&#127794; &#9973; &#127957;&#65039; &#128758; &#127958;&#65039; &#9973; &#127919; &#128293; &#127794;</div>
+      <div id="mapCards" class="map-grid"></div>
+    </section>
+
+    <section id="lessonScreen" class="screen" aria-labelledby="lessonTitle">
+      <header class="screen-header"><button class="ghost-button" id="backMapButton" type="button">Map</button><div><p class="eyebrow" id="lessonDay"></p><h2 id="lessonTitle"></h2><p id="lessonLocation" class="location-line"></p></div><div id="lessonBadge" class="badge-pill"></div></header>
+      <div class="lesson-grid">
+        <article class="campy-card wide"><div class="campy-face">&#128059;</div><div><p class="eyebrow">Campy Mission</p><p id="campyMissionText"></p><p id="campyMoodText" class="campy-mood" aria-live="polite"></p></div></article>
+        <article class="panel story-card"><div id="lessonCharacter" class="character-bubble"></div><h3>Story</h3><p id="storyText"></p><button class="listen-button" id="storyListenButton" type="button">Listen</button></article>
+        <article class="panel"><div class="section-title-row"><h3>Vocabulary</h3><span class="hint-chip">Tap 中文</span></div><div id="vocabularyList" class="word-grid"></div></article>
+        <article class="panel wide"><div class="section-title-row"><h3>Listen & Repeat</h3><span id="modeLabel" class="mode-label"></span></div><div id="phraseList" class="phrase-grid"></div></article>
+        <article class="panel"><h3>Mini Game</h3><p id="miniGamePrompt" class="mini-game-prompt"></p><div id="miniGameArea" class="mini-game-area"></div><p id="miniGameResult" class="result-text" aria-live="polite"></p></article>
+        <article class="panel"><h3>Quiz</h3><p id="quizQuestion" class="quiz-question"></p><div id="quizOptions" class="quiz-options"></div><p id="quizResult" class="result-text" aria-live="polite"></p></article>
+        <article class="panel"><h3>Speak Challenge</h3><p id="speakChallengeText"></p><button class="listen-button" id="speakChallengeButton" type="button">Listen</button></article>
+        <article class="panel"><h3>Brother Mission</h3><p id="brotherMissionText"></p></article>
+        <article class="panel"><h3>Family Challenge</h3><p id="familyChallengeText"></p></article>
+      </div>
+      <div class="complete-panel"><button id="completeDayButton" class="primary-button" type="button">Complete Day</button></div>
+    </section>
+
+    <section id="badgeScreen" class="screen badge-screen"><div class="badge-unlock"><p class="mascot">&#128059; Campy</p><p class="eyebrow">Badge Unlocked</p><h2 id="unlockedBadge"></h2><p id="badgeMessage"></p><button id="badgeMapButton" class="primary-button" type="button">Back to Camp Map</button></div></section>
+    <section id="certificateScreen" class="screen certificate-screen"><div class="certificate"><p class="eyebrow">Adventure Certificate</p><h2 id="certificateTitle"></h2><p>Completed 7 days of camp English practice from Taiwan to Howe Sound.</p><div id="certificateBadges" class="certificate-badges"></div><button id="certificateMapButton" class="primary-button" type="button">Back to Camp Map</button></div></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
